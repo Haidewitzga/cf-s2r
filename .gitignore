@@ -1,0 +1,67 @@
+# Visual Studio / .NET build output and user-specific files
+# (keeps generated files out of Git so they never cause merge conflicts)
+
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+out/
+
+## C/C++ build artifacts
+*.obj
+*.pdb
+*.ilk
+*.ipch
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.idb
+*.VC.db
+*.VC.VC.opendb
+
+## NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+## Python (in case we use it)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+## Node (in case we use it)
+node_modules/
+
+## OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+## Local secrets / environment files - never commit these
+.env
+*.local.json
